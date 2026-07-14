@@ -1,0 +1,38 @@
+body{
+font-family : git
+background-color: white;
+margine: 40px;
+}
+
+h1{
+color: blue;
+text-align:center;
+}
+
+h2{
+color:red;
+}
+
+table{
+box-shadow: 0 0 10px;
+border-collapse: collapse;
+}
+
+tr{
+text-align: center;
+color : black;
+border: 1px solid black;
+padding: 10px;
+}
+
+th{
+background-color : lightblue;
+text-align:center;
+border-bottom: 1px solid black;
+padding: 10px;
+}
+
+th,td{
+border: 1px solid black;
+padding : 12px;
+}
